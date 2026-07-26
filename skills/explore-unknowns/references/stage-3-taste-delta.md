@@ -64,11 +64,21 @@ any new durable taste has been proposed to memory.
 ## Techniques
 
 - **Design directions.** Render the same real data four incompatible ways so the
-  only variable is the design. Steal/skip chips under each assemble the reply.
-  For users who will know it when they see it.
+  only variable is the design. Print the shared data where the user can see it and
+  hold it constant, so a preference they form is about the design and not about
+  one option happening to show nicer rows. Label the directions and the individual
+  elements worth reacting to, so "the second one's header, the third one's density"
+  is sayable as `T2 header`, `T3 density`. Steal/skip chips under each assemble the
+  reply. For users who will know it when they see it.
 - **Mock before you wire.** A throwaway clickable mock with fake data, toggleable
   placements, A/B questions, before touching the real app. The user finds out
-  what they want the moment they can click it.
+  what they want the moment they can click it. Declare what is inert, on the mock
+  itself: which controls do something, which are pictures of controls, and that no
+  real code was touched ("the placement buttons really do move the toolbar; the
+  pen and arrow are drawn, they do not draw; nothing here is wired to the app").
+  A mock is judged partly on whether it feels finished, so an undeclared dead
+  control reads as a bug in the design rather than as an absent feature, and the
+  user spends their reaction on the wrong thing.
 - **Teach the vocabulary.** When the request is vague because the user lacks the
   domain's words, ladder from their words to the professional terms, each rung
   paired with the precise prompt it unlocks. Watch for a vocabulary collision:

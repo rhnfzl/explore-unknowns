@@ -29,11 +29,21 @@ code the task will touch and turns silent traps into map entries.
 
 1. State the coverage plainly: "the sweep covered the N files this task touches,
    plus the M checklist families". Silent truncation reads as full coverage when
-   it is not.
+   it is not. Where you actually inspected history, migrations in flight, or prior
+   attempts at this job, add those counts to the same sentence, because they are
+   what tells the user the sweep looked past the current file contents. Only add a
+   count you took from something you really read, name what it counts, and drop the
+   ones that do not apply; there is no fixed set of numbers to fill in. A count of
+   search hits is not a count of files read, and reporting it as one is the
+   fabrication this rule exists to prevent. No estimate, no effort figure, and no
+   invented ticket or commit reference ever appears here.
 2. Report each finding as a card, plain words first: **what it is** (one plain
    sentence a non-expert can follow), **why it bites**, **what it changes** about
    the task, then the **evidence** (file and line, leaf-traced for any flow or
-   boundary claim). Print a visible `Priority: <label>` field using exactly one
+   boundary claim). Head each card with its `L` label from stage 5's registry, so a
+   user who wants to wave three of them off can send `L2 dismiss, L5 dismiss, L6 b`
+   on one line instead of writing a paragraph per card. Print a visible
+   `Priority: <label>` field using exactly one
    stage 5 label: `Changes this task`, `Nearby finding`, or
    `Urgent outside scope`. Show `Changes this task` cards first without hiding
    adjacent cards. Confirmation is a separate field; a finding without a trace
