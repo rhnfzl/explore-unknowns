@@ -7,10 +7,12 @@ answer lives with the user or in the territory.
 
 The interview loop is a solved problem: the **grilling** skill already runs a
 relentless, one-at-a-time, blast-radius-ordered interview that recommends an
-answer per question and looks up facts instead of asking. Use grilling for the
-question loop when it is available; if it is not installed, run the fallback loop
-from SKILL.md inline rather than breaking. Do not invent a second interview
-mechanic beyond that fallback:
+answer per question and looks up facts instead of asking. When it is installed,
+invoke it for the question loop rather than running a similar loop yourself; an
+imitation drops the conventions the skill enforces, which is the whole reason to
+hand the loop over. If it is not installed, run the fallback loop from SKILL.md
+inline rather than breaking. Do not invent a second interview mechanic beyond
+that fallback:
 
 - **Inline-tier walks:** `grill-me` (plain grilling).
 - **Artifact-tier walks:** `grill-with-docs`, so its ADRs and glossary feed the
@@ -62,9 +64,11 @@ user. Then exit by entrance:
 ## When the effort is bigger than one session
 
 If the queue of decisions is clearly too large for one agent session, stop the
-walk and hand the settled ground plus the decision queue to the **wayfinder**
-skill, which charts them as tickets on the issue tracker and resolves them one
-at a time. Do not try to force a multi-session effort through a single walk.
+walk and hand the settled ground plus the decision queue to whatever charts
+multi-session work as tickets on your issue tracker, so they are resolved one at
+a time. Your `territory.md` names that route; with nothing named, hand over the
+same material as a plain ordered list of proposed tickets and label it as
+proposed. Do not try to force a multi-session effort through a single walk.
 
 ## Techniques (beyond the plain interview)
 

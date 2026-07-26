@@ -14,3 +14,8 @@ territory.md
 .claude/
 .code-review-graph/
 .superpowers/
+
+# Per-machine agent instruction files. These hold workspace internals by design,
+# so they must never be tracked, on any clone.
+CLAUDE.local.md
+AGENTS.local.md

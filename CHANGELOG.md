@@ -4,6 +4,27 @@ All notable changes to this skill are documented here. The version in this file,
 in `.claude-plugin/plugin.json`, and in `SKILL.md`'s frontmatter must always match
 the release tag; the release workflow fails loudly if they drift.
 
+## 1.1.1 - 2026-07-26
+
+- Removed two private skill names from the portable spine. The routes they served
+  (charting work too big for one session, and deep external research inside a
+  stage) are now described generically and deferred to named slots in
+  `territory.md`, with a stated fallback when no slot is filled. The spine now
+  names only publicly available skills.
+- Moved the map diagram from a specific named tool to the profile's diagram tool,
+  matching the slot `territory.example.md` already had for it.
+- Added a "Skills and routes the walk hands work to" section to
+  `territory.example.md` covering the work-charting route, research skill,
+  interview skill, and HTML-artifact skill.
+- Made delegation an instruction to invoke, not a suggestion: stage 2 invokes the
+  grilling skill for the question loop and artifact-tier stage 5 invokes the
+  HTML-artifact skill to build the page, instead of running a lookalike inline.
+  Imitating a delegated skill silently discards the conventions that are the only
+  reason to delegate.
+- Added `CLAUDE.local.md` and `AGENTS.local.md` to `.gitignore`. Per-machine agent
+  instruction files hold workspace internals by design and must not be trackable
+  on any clone.
+
 ## 1.1.0 - 2026-07-26
 
 - Gave every map entry a short label, fixed for the life of the task, so a
