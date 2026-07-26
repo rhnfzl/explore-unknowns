@@ -82,6 +82,15 @@ Whatever the source, its output enters the map only as a flagged advisory class,
   - the scenarios or tests this work must pass to count as done
   - a copyable implementation prompt for whoever (or whatever) builds it
 
+## Skills and routes the walk hands work to
+
+The walk deliberately does not own work another tool already does well. Name your local equivalents here, and leave a slot blank if you have none: the walk degrades to doing that part inline rather than breaking.
+
+- Work too big for one session. When the decision queue will not fit in a single agent session, the walk stops and hands the settled ground plus the queue to `<your-work-charting-route>` (a planning skill, an issue-tracker workflow, or simply "give me the proposed tickets as a list"). It charts the effort as tickets resolved one at a time. This sits above the walk, never inside it.
+- Deep external research inside a stage. When a stage needs real research rather than a lookup, route it to `<your-research-skill>`. With nothing named, the walk does the research inline and says so.
+- The interview. The walk hands the question loop to a grilling skill when one is installed. Name yours here if it is not the default: `<your-interview-skill>`.
+- The committed artifact. Name the skill that builds your HTML review surfaces: `<your-html-artifact-skill>`. The walk invokes it rather than hand-writing markup, so your house conventions and index stay enforced by that skill.
+
 ## Persistence of OPEN decisions
 
 An OPEN decision is a question the walk raised that nobody could settle before the interview ended. One that survives unresolved gets proposed to `<your-memory-store>` only when it passes the same three gates: hard to reverse, surprising without context, a real trade-off. Everything else dies with the map, and that is fine.

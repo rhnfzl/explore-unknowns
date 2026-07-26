@@ -22,7 +22,7 @@ description: >-
   already underway.
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.1.1"
   author: "rhnfzl"
 ---
 
@@ -176,8 +176,10 @@ skill's vocabulary.
   handoff.
 - **Too big for one session.** When the full walk finds the effort will not fit
   in one agent session, stop and hand the settled ground plus open decisions to
-  the **wayfinder** skill, which charts the work as tickets on the issue tracker.
-  Wayfinder sits above this walk, it is not a stage inside it.
+  whatever charts multi-session work as tickets on your issue tracker, named in
+  your `territory.md`. With nothing named, hand over the settled ground and the
+  decision queue as a plain ordered list of proposed tickets and say that is what
+  it is. That charting step sits above this walk, it is never a stage inside it.
 
 For a direct phase entrance, use the first matching rule:
 
@@ -209,11 +211,20 @@ enforced by their own tooling:
   `grill-me` (plain grilling). Artifact-tier walks use `grill-with-docs`, whose
   ADRs and glossary feed the map's `<dfn>` glossary.
 - **The map artifact** (artifact-tier) -> the **human-html** skill for the
-  committed page and **excalidraw-mcp** for the map diagram. Its lifecycle
-  follows the full or partial contract in stage 5.
+  committed page, and the profile's diagram tool for the map diagram. Its
+  lifecycle follows the full or partial contract in stage 5.
 - **Graph queries** (stage 1) -> the graph tools the profile names.
 - **Profile landmine checks** (stage 4) -> the skills the profile names for them.
-- **Deep external research** inside a stage -> **recursive-research**.
+- **Deep external research** inside a stage -> a dedicated research skill when
+  your setup names one in `territory.md`.
+
+Delegate by invoking the skill, not by imitating it. When a delegated skill is
+installed, load it (the Skill tool, or whatever your runtime uses to invoke one)
+at the moment the stage reaches its work: stage 2 invokes grilling to run the
+question loop, and an artifact-tier stage 5 invokes the HTML-artifact skill to
+build the committed page instead of hand-writing the markup. Running a passable
+imitation is the common failure here, and it quietly discards the conventions the
+delegation exists to keep, which is the only reason to delegate at all.
 
 Delegation is the primary path, not a hard dependency. If a delegated skill is
 not installed on this machine, do the work inline rather than break: run the

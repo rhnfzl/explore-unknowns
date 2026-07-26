@@ -14,9 +14,12 @@ The tier was declared back in stage 1.
 - **Artifact-tier:** use for build-queue work; when merge readiness or
   stakeholder buy-in is requested; when the task or change crosses an
   architecture, data, security, cost, or user-visible boundary; or when a
-  durable reviewer handoff is needed. Finish or create the committed page with
-  the **human-html** skill, and draw the four-quadrant map diagram with
-  **excalidraw-mcp**. Follow the profile for where it lands and how it is indexed,
+  durable reviewer handoff is needed. Finish or create the committed page by
+  invoking the **human-html** skill, not by hand-writing the markup yourself, so
+  its scaffold, validation, and index stay enforced by the skill that owns them;
+  hand-write the page only when that skill is absent. Draw the four-quadrant map
+  diagram with the profile's diagram tool.
+  Follow the profile for where it lands and how it is indexed,
   and use the task-scoped name defined in `after-the-walk.md`. Before hand-over,
   run an adversarial second-eye self-review of the map asking what it missed and
   which claim lacks evidence. This reviews the map artifact, not the code or
