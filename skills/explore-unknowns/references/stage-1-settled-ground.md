@@ -90,8 +90,11 @@ codified. It only surfaces the gap.
 - List the settled ground: the request, the facts the territory pins down,
   constraints and decisions already made, and the preloaded standing rules.
   Distinguish what is locked from what you are merely assuming; flag assumptions
-  as "settled unless you say otherwise". State each fact in plain words: what it
-  is and why it matters to the user. Keep the file and line out of the sentence
+  as "settled unless you say otherwise". Give each one its `S` label from stage 5's
+  registry as you list it, so overriding the fourth of nine costs the user four
+  characters (`S4 wrong: ...`) instead of a paragraph locating which fact they
+  mean. State each fact in plain words: what it is and why it matters to the
+  user. Keep the file and line out of the sentence
   and collect them in a separate, collapsed "Evidence" area so a reviewer can
   verify without the reader wading through code names. Define the first coined
   term you reach for (for example what a "reconciler" or an "idempotency key"
@@ -108,6 +111,22 @@ codified. It only surfaces the gap.
   and handoff, not the pre-build stages.
 - If the scan already surfaced a finding that reframes the task, disclose it now
   in plain words and file it under its quadrant. Do not save it for stage 4.
+  When the scan materially changes what the task is, show the two readings against
+  each other rather than in separate paragraphs, because the gap is the point and
+  it is invisible when the halves are apart:
+
+  > **What you asked for:** add a new sign-in provider. Which sounds like: write
+  > one new provider file next to the existing ones and register it.
+  >
+  > **What you are actually walking into:** session storage is mid-migration and
+  > production still reads from the old store; one existing provider skips the
+  > shared sign-in pipeline entirely, so copying it would skip it too; and a
+  > previous attempt at this was reverted last year.
+
+  Materially means the honest scope, the risk, or the shape of the work is
+  different from the request's plain reading, not merely that you learned details.
+  Skip it otherwise. A contrast on ordinary work is ceremony, and one printed
+  every time stops carrying a signal.
 - On a full walk or interview entrance, the first stage-2 question may ride along
   in this same message. For a taste, design, or brainstorm request, the first
   concrete reaction leads too: open with a few distinct directions or a quick

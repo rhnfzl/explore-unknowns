@@ -113,7 +113,7 @@ map, ledger, and explainer.
 
 | Path | What it is |
 |---|---|
-| `SKILL.md` | The portable spine: phase-aware entrances, the walk, its three moves, and its rules. |
+| `SKILL.md` | The portable spine: phase-aware entrances, the walk, its four moves, and its rules. |
 | `references/` | One file per stage, plus an after-the-walk guide, read as each stage opens. |
 | `territory.example.md` | Fill-in-the-blanks template for your own project profile. |
 | `evals/evals.json` | Example prompts and the behavior each should produce. |

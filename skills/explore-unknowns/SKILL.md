@@ -22,7 +22,7 @@ description: >-
   already underway.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   author: "rhnfzl"
 ---
 
@@ -60,7 +60,7 @@ map with self-contained HTML and no harness coupling. This keeps the skill
 portable without a config schema: the territory is swappable by editing one
 file, not by threading options through the walk.
 
-## Three moves at every stage
+## Four moves at every stage
 
 - **Explain before you cite.** This skill fires when the user does not know the
   territory yet, and the code was often written by someone, or something, other
@@ -104,7 +104,25 @@ file, not by threading options through the walk.
 - **Every artifact assembles the reply.** End each artifact with the user's next
   message pre-drafted: steal/skip chips, resonate checkboxes, a decisions table,
   a copyable sharpened prompt. Their reaction becomes their next message with
-  near-zero typing.
+  near-zero typing. Chips and buttons are only a typing shortcut; the part that
+  works everywhere, including a plain inline reply with no HTML at all, is the
+  label. Give every item the walk emits a short label, fixed for the life of the
+  task, so the user names what they are reacting to instead of describing it.
+  Close each reply with one line teaching the grammar: "Reply with a label and
+  what you want, for example `D2 b`, `L3 dismiss`, or `S4 wrong: prod still reads
+  Postgres`." Honour several on one line. A label is a bare handle sitting next to
+  a plain sentence, never a term the user has to learn the meaning of.
+- **The map is the state; every reply renders it.** The map holds each label and
+  its current answer. A reply, a chip row, or a copyable block is a rendering of
+  that state, not a second copy of it. Two renderings may differ in presentation,
+  a shown table can mark an unanswered slot with a blank the copyable version
+  must not inherit, as long as both derive from the map. When a rendering and the
+  map disagree, the map is authoritative and gets rewritten. Never renumber a
+  label: the map is the registry, and a label that moves breaks the only thing the
+  grammar promises. Inline, where there is no map file, the newest map fragment in
+  the reply is that state; the fragments above it in scrollback are stale
+  renderings, not competing versions, so a label keeps its meaning across the whole
+  conversation.
 
 ## The pre-build walk
 
@@ -203,6 +221,12 @@ question loop yourself (one material question at a time, highest blast radius
 first, recommended answer as lettered options, close on the map), write the map
 as a self-contained HTML file or a plain table, and skip the diagram or draw it
 as a text sketch. The walk degrades, it never stalls.
+
+Say what survives, do not just promise that it degraded. In one line, name what
+the user still gets and what they lose ("no diagram tool here, so the map is a
+plain table and the four quadrants are headings instead of a picture; every
+finding and label is unchanged"). A thinner walk stated plainly is a visible
+choice the user can correct; an unannounced one reads as the full walk.
 
 ## Rules
 

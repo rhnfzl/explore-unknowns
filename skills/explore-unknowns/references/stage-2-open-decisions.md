@@ -29,8 +29,11 @@ about code they have not first seen explained in plain words.
    ("still queued after this: ...") so the user sees how much walk remains.
 2. Hand the queue to grilling, resolved one at a time, highest architectural
    blast radius first, each with your recommended answer as lettered options the
-   user can pick in a few characters. When the user prefers a structured choice,
-   present it as a single question with a marked recommended default.
+   user can pick in a few characters. Give every question its `D` label from stage
+   5's registry, and keep the letters for the options, so an answer is `D2 b` and
+   stays unambiguous when the user answers three at once or comes back to one a
+   day later. When the user prefers a structured choice, present it as a single
+   question with a marked recommended default.
 3. Close every question one of five ways, always in front of the user:
    - **Answered by the user.**
    - **Answered by the territory.** Go read it instead of asking, then show the

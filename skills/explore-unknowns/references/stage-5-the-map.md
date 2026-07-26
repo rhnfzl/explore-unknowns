@@ -20,8 +20,10 @@ The tier was declared back in stage 1.
   and use the task-scoped name defined in `after-the-walk.md`. Before hand-over,
   run an adversarial second-eye self-review of the map asking what it missed and
   which claim lacks evidence. This reviews the map artifact, not the code or
-  change. Follow any extra profile instructions; if the reviewer is unavailable,
-  note that on the map and proceed.
+  change. Carry its answer into the weakest-part line below, by label, rather than
+  leaving it inside the review. Follow any extra profile instructions; if the
+  reviewer is unavailable, note that on the map, pick the weakest part yourself,
+  and proceed.
 - **Inline-tier:** use only for low-risk internal work when none of the
   artifact-tier predicates applies. Keep the decisions table in the reply, with
   no committed file. The "every artifact assembles the reply" move still applies,
@@ -39,6 +41,22 @@ The tier was declared back in stage 1.
 
 Artifact names, same-task updates, and collision handling are defined once in
 [after-the-walk.md](after-the-walk.md).
+
+## The map is the label registry
+
+Every entry in every quadrant carries a short label, assigned when the entry
+first appears and fixed for the life of the task: `S1`, `S2` for settled facts and
+the assumptions you are treating as settled, `D1`, `D2` for decisions, `T1`, `T2`
+for taste findings, `L1`, `L2` for landmines. The map owns the numbering. A new
+entry takes the next free number in its quadrant; a closed or withdrawn entry
+keeps its label and is marked, never reused and never renumbered, because the
+user may have quoted it three replies ago.
+
+The labels exist so a reaction costs the user a few characters instead of a
+sentence. Close every reply that shows map entries with the grammar line from
+[SKILL.md](../SKILL.md#four-moves-at-every-stage), and honour several reactions
+sent on one line. Keep the label a bare handle beside a plain sentence: the user
+should never have to be told what the letter stands for to use it.
 
 ## The map contents
 
@@ -66,6 +84,23 @@ dangerous synonyms, so the next prompt does not reintroduce the confusion.
 In an inline map, close with a short "terms used" list, three to five lines
 defining the coined words in plain language, so the definitions do not die in
 scrollback.
+
+## Name the weakest part
+
+Every map, in both tiers, carries one visible line naming the judgment on it that
+rests on the least evidence, and what would settle it. Give the label, say in
+plain words why it is the soft spot, and name the one check that would harden it:
+"Weakest part: `S3`. That export volumes are low comes from one dashboard glance,
+not a query, and the whole batching decision `D2` leans on it. A count over last
+month's exports would settle it."
+
+This exists because the walk already looks for the answer and then throws it away.
+On artifact-tier work the adversarial second-eye self-review asks what the map
+missed and which claim lacks evidence; nothing previously required that answer to
+reach the user, so the most useful sentence in the review died inside it. Pick the
+weakest part yourself when no reviewer ran. If the map genuinely has no soft spot,
+say which claim is load-bearing and how it was verified instead; do not omit the
+line, and do not pad it with a claim you do not believe is weak.
 
 ## Discovery priority
 
